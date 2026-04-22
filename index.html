@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄紫怡 | AI 产品经理作品集</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            scroll-behavior: smooth;
+            line-height: 1.7;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #db2777 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero-bg {
+            background-image: radial-gradient(circle at 0% 0%, rgba(79, 70, 229, 0.08) 0%, transparent 50%),
+                              radial-gradient(circle at 100% 100%, rgba(219, 39, 119, 0.08) 0%, transparent 50%);
+        }
+        .section-tag {
+            @apply inline-block px-3 py-1 text-xs font-semibold tracking-wider text-indigo-600 uppercase bg-indigo-50 rounded-full mb-4;
+        }
+        .experience-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.1);
+        }
+        .career-step::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -2rem;
+            width: 1.5rem;
+            height: 2px;
+            background: #e2e8f0;
+            display: none;
+        }
+        @media (min-width: 768px) {
+            .career-step:not(:last-child)::after { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-card border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-8 lg:px-16">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center space-x-2">
+                    <span class="text-xl font-bold gradient-text">Portfolio</span>
+                    <span class="text-slate-400 text-sm hidden sm:block">| AI 产品经理</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#home" class="hover:text-indigo-600 transition-colors">首页</a>
+                    <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#experience" class="hover:text-indigo-600 transition-colors">Experience</a>
+                    <a href="#project-speaklogic" class="hover:text-indigo-600 transition-colors">Project</a>
+                    <a href="#analysis" class="hover:text-indigo-600 transition-colors">Analysis</a>
+                    <a href="#contact" class="text-indigo-600 font-semibold">Contact</a>
+                </div>
+                <button class="md:hidden p-2 text-slate-600">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-48 pb-32 hero-bg">
+        <div class="max-w-6xl mx-auto px-8 lg:px-16">
+            <div class="flex flex-col items-center text-center">
+                <div class="flex flex-col items-center animate-fade-in">
+                    <!-- Avatar and Name Block -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 mb-10">
+                        <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-white shadow-2xl ring-4 ring-indigo-50 transition-transform hover:scale-105 duration-500">
+                            <img src="avatar.jpg" alt="黄紫怡" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center md:text-left">
+                            <h1 class="text-6xl md:text-8xl font-extrabold text-slate-900 tracking-tight mb-2">黄紫怡</h1>
+                            <h2 class="text-indigo-600 font-bold tracking-widest uppercase text-lg md:text-xl">AI 产品经理 (实习/校招)</h2>
+                        </div>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="flex flex-col items-center space-y-2 mb-12 text-slate-400 text-sm">
+                        <div class="flex items-center space-x-6">
+                            <a href="tel:+8618515419902" class="hover:text-indigo-600 transition-colors flex items-center">
+                                <i data-lucide="phone" class="w-3.5 h-3.5 mr-1.5"></i> +86 185-1541-9902
+                            </a>
+                            <a href="mailto:huangzyi6468@163.com" class="hover:text-indigo-600 transition-colors flex items-center">
+                                <i data-lucide="mail" class="w-3.5 h-3.5 mr-1.5"></i> huangzyi6468@163.com
+                            </a>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-lucide="message-circle" class="w-3.5 h-3.5 mr-1.5"></i> WeChat: Hzy0030301
+                        </div>
+                    </div>
+
+                    <h2 class="text-4xl md:text-6xl font-black text-slate-900 tracking-tight leading-tight mb-6">
+                        在不确定的对话里，设计<span class="gradient-text">确定的好体验</span>
+                    </h2>
+                    <p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-500 mb-12 leading-relaxed">
+                        我想做在 “不确定对话” 中设计 “确定性体验” 的产品经理。
+                    </p>
+
+                    <!-- Keywords as Rounded Labels -->
+                    <div class="flex flex-wrap justify-center gap-4 mb-16">
+                        <span class="px-6 py-2 bg-blue-500 text-white rounded-full text-sm font-bold tracking-wide shadow-sm">AI 交互体验</span>
+                        <span class="px-6 py-2 bg-blue-500 text-white rounded-full text-sm font-bold tracking-wide shadow-sm">语音与表达</span>
+                        <span class="px-6 py-2 bg-blue-500 text-white rounded-full text-sm font-bold tracking-wide shadow-sm">学习反馈设计</span>
+                        <span class="px-6 py-2 bg-blue-500 text-white rounded-full text-sm font-bold tracking-wide shadow-sm">结构化思维</span>
+                        <span class="px-6 py-2 bg-blue-500 text-white rounded-full text-sm font-bold tracking-wide shadow-sm">指标与边界</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <a href="#experience" class="px-10 py-4 bg-indigo-600 text-white rounded-full font-bold hover:bg-indigo-700 transition-all shadow-xl shadow-indigo-100">
+                        查看实战经历
+                    </a>
+                    <a href="#contact" class="px-10 py-4 bg-white text-slate-700 border border-slate-200 rounded-full font-bold hover:bg-slate-50 transition-all">
+                        获取完整作品集
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-32 bg-white opacity-0 animate-fade-in" style="animation-delay: 0.1s;">
+        <div class="max-w-7xl mx-auto px-8 lg:px-16">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div class="space-y-10">
+                    <div>
+                        <span class="section-tag">About｜关于我</span>
+                        <h2 class="text-4xl font-bold text-slate-900 mb-8 leading-tight">播音主持的底色 × 教育学的逻辑</h2>
+                        <div class="space-y-6 text-slate-600 text-lg">
+                            <p>
+                                <strong class="text-slate-900">本科：贵州师范大学 - 播音与主持艺术</strong><br>
+                                训练了我对“表达是否听得进去”的天然敏感度，理解声音背后的情绪与节奏。
+                            </p>
+                            <p>
+                                <strong class="text-slate-900">硕士：南安普顿大学 - 教育学</strong><br>
+                                训练了我对“人如何真正学会并改变行为”的深度理解，关注反馈机制的有效性。
+                            </p>
+                            <p class="pt-4 border-t border-slate-100 italic">
+                                这两件事，正好对应当下 AI 产品的关键短板：AI 很能“说”，但常常“不像人”；AI 很能“教”，但反馈方式不一定能让用户真正进步。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-900 p-8 rounded-3xl text-white shadow-2xl relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-indigo-500/10 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110"></div>
+                        <h3 class="font-bold text-indigo-400 mb-4 flex items-center text-xl">
+                            <i data-lucide="lightbulb" class="w-6 h-6 mr-3"></i> 我对 AI PM 的理解
+                        </h3>
+                        <p class="text-slate-300 leading-relaxed italic text-lg">
+                            “传统 PM 设计确定的系统；AI PM 设计不确定的对话。用户输入不可控，但体验必须稳定、有用、舒适。”
+                        </p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="space-y-6 pt-12">
+                        <div class="bg-indigo-50 p-8 rounded-3xl border border-indigo-100 hover:shadow-lg transition-all">
+                            <i data-lucide="users" class="w-10 h-10 text-indigo-600 mb-6"></i>
+                            <h4 class="font-bold text-xl mb-3 text-indigo-900">理解人</h4>
+                            <p class="text-sm text-indigo-800/70">用户为何问、在意什么、害怕什么？设计适配偏好的回应。</p>
+                        </div>
+                        <div class="bg-indigo-600 p-8 rounded-3xl text-white shadow-xl hover:bg-indigo-700 transition-all">
+                            <i data-lucide="zap" class="w-10 h-10 mb-6"></i>
+                            <h4 class="font-bold text-xl mb-3">优势匹配</h4>
+                            <p class="text-sm text-indigo-100">在数字人助教与个性化文旅实战中练习“把不确定性做成确定体验”。</p>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200 hover:shadow-lg transition-all">
+                            <i data-lucide="code" class="w-10 h-10 mb-6 text-slate-700"></i>
+                            <h4 class="font-bold text-xl mb-3 text-slate-900">约束 AI</h4>
+                            <p class="text-sm text-slate-500">如何让模型输出长期保持在安全、有用、体面、可控的范围？</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-lg transition-all">
+                            <i data-lucide="target" class="w-10 h-10 text-purple-500 mb-6"></i>
+                            <h4 class="font-bold text-xl mb-3 text-slate-900">求职方向</h4>
+                            <p class="text-sm text-slate-500">语音交互 / 对话设计 / AI 教练型产品 / 反馈机制</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-32 bg-slate-50 opacity-0 animate-fade-in" style="animation-delay: 0.2s;">
+        <div class="max-w-7xl mx-auto px-8 lg:px-16">
+            <div class="text-center mb-24">
+                <span class="section-tag">Work Experience｜实战经历</span>
+                <h2 class="text-4xl font-bold text-slate-900">核心实战经历</h2>
+                <p class="text-slate-500 mt-4 text-lg">从 0 到 1 的实战支撑，将 AI 能力转化为业务价值</p>
+            </div>
+
+            <div class="relative">
+                <!-- Vertical Line -->
+                <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 top-0 h-full w-px bg-slate-200"></div>
+
+                <div class="space-y-20">
+                    <!-- TAL -->
+                    <div class="relative flex flex-col md:flex-row items-center">
+                        <div class="hidden md:flex md:w-1/2 justify-end pr-16 text-right">
+                            <div class="space-y-1">
+                                <p class="text-indigo-600 font-bold text-xl">2025.09 - 2026.01</p>
+                                <p class="text-slate-400 font-medium">天津</p>
+                            </div>
+                        </div>
+                        <div class="absolute left-[-4px] md:left-1/2 transform md:-translate-x-1/2 w-2 h-2 rounded-full bg-indigo-600 ring-4 ring-indigo-100 z-10"></div>
+                        <div class="md:w-1/2 md:pl-16 w-full pl-8">
+                            <div class="experience-card bg-white p-10 rounded-3xl border border-slate-200 transition-all">
+                                <div class="flex flex-col sm:flex-row justify-between items-start mb-6">
+                                    <h3 class="text-3xl font-black text-slate-900">学而思｜产品运营</h3>
+                                    <span class="bg-indigo-50 text-indigo-700 text-xs px-3 py-1 rounded-full font-bold mt-2 sm:mt-0">AI 数字人</span>
+                                </div>
+                                <p class="md:hidden text-indigo-600 font-bold mb-4">2025.09 - 2026.01</p>
+                                <ul class="space-y-3 text-slate-600 text-lg">
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-indigo-500 shrink-0 mt-1.5"></i>
+                                        <span>深度参与 <strong class="text-slate-900">AI 数字人助教</strong> 0-1 落地，负责模型测评指标设计与 API 落地</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-indigo-500 shrink-0 mt-1.5"></i>
+                                        <span>5个月交付 MVP 支持 500+ 教师，<strong class="text-indigo-600 text-xl">答疑效率提升 5 倍，教师负担降低 40%</strong></span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EasyTransfer -->
+                    <div class="relative flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/2 md:pr-16 w-full pl-8 order-2 md:order-1">
+                            <div class="experience-card bg-white p-10 rounded-3xl border border-slate-200 transition-all text-right md:text-left">
+                                <div class="flex flex-col sm:flex-row-reverse md:flex-row justify-between items-start mb-6">
+                                    <h3 class="text-3xl font-black text-slate-900 w-full md:w-auto">易思汇｜海外产品运营</h3>
+                                    <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1 rounded-full font-bold mt-2 sm:mt-0">海外运营</span>
+                                </div>
+                                <p class="md:hidden text-indigo-600 font-bold mb-4">2024.08 - 2024.11</p>
+                                <ul class="space-y-3 text-slate-600 text-left text-lg">
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-blue-500 shrink-0 mt-1.5"></i>
+                                        <span>搭建线上线下联动触达体系，优化南安普顿大学缴费产品转化路径</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-blue-500 shrink-0 mt-1.5"></i>
+                                        <span>沉淀可复用运营模型，<strong class="text-indigo-600 text-xl">月均 30+ 有效咨询，转化率提升至 5%</strong></span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="absolute left-[-4px] md:left-1/2 transform md:-translate-x-1/2 w-2 h-2 rounded-full bg-blue-600 ring-4 ring-blue-100 z-10"></div>
+                        <div class="hidden md:flex md:w-1/2 justify-start pl-16 order-1 md:order-2">
+                            <div class="space-y-1">
+                                <p class="text-blue-600 font-bold text-xl">2024.08 - 2024.11</p>
+                                <p class="text-slate-400 font-medium">英国/海外</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI Travel -->
+                    <div class="relative flex flex-col md:flex-row items-center">
+                        <div class="hidden md:flex md:w-1/2 justify-end pr-16 text-right">
+                            <div class="space-y-1">
+                                <p class="text-teal-600 font-bold text-xl">2024.03 - 2024.08</p>
+                                <p class="text-slate-400 font-medium">贵州/校园</p>
+                            </div>
+                        </div>
+                        <div class="absolute left-[-4px] md:left-1/2 transform md:-translate-x-1/2 w-2 h-2 rounded-full bg-teal-600 ring-4 ring-teal-100 z-10"></div>
+                        <div class="md:w-1/2 md:pl-16 w-full pl-8">
+                            <div class="experience-card bg-white p-10 rounded-3xl border border-slate-200 transition-all">
+                                <div class="flex flex-col sm:flex-row justify-between items-start mb-6">
+                                    <h3 class="text-3xl font-black text-slate-900">AI 个性化文旅解决方案</h3>
+                                    <span class="bg-teal-50 text-teal-700 text-xs px-3 py-1 rounded-full font-bold mt-2 sm:mt-0">创业项目</span>
+                                </div>
+                                <p class="md:hidden text-indigo-600 font-bold mb-4">2024.03 - 2024.08</p>
+                                <ul class="space-y-3 text-slate-600 text-lg">
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-teal-500 shrink-0 mt-1.5"></i>
+                                        <span>打造 AI 行程规划与智能导览模块，落地 MVP 开发</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-teal-500 shrink-0 mt-1.5"></i>
+                                        <span><strong class="text-indigo-600 text-xl">用户需求匹配度达 85%</strong>，获贵州省“互联网+”大赛产业赛道认可</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Station -->
+                    <div class="relative flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/2 md:pr-16 w-full pl-8 order-2 md:order-1">
+                            <div class="experience-card bg-white p-10 rounded-3xl border border-slate-200 transition-all">
+                                <div class="flex flex-col sm:flex-row-reverse md:flex-row justify-between items-start mb-6">
+                                    <h3 class="text-3xl font-black text-slate-900 w-full md:w-auto">孝感市电视台｜运营</h3>
+                                    <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-bold mt-2 sm:mt-0">媒体内容</span>
+                                </div>
+                                <p class="md:hidden text-indigo-600 font-bold mb-4">2022.07 - 2022.11</p>
+                                <ul class="space-y-3 text-slate-600 text-lg">
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-slate-400 shrink-0 mt-1.5"></i>
+                                        <span>建立音频品控机制，<strong class="text-slate-900">200+ 条新闻零差错上线</strong></span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 mr-3 text-slate-400 shrink-0 mt-1.5"></i>
+                                        <span>统筹采编全流程，<strong class="text-indigo-600 text-xl">新人上岗效率提升 30%</strong></span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="absolute left-[-4px] md:left-1/2 transform md:-translate-x-1/2 w-2 h-2 rounded-full bg-slate-400 ring-4 ring-slate-100 z-10"></div>
+                        <div class="hidden md:flex md:w-1/2 justify-start pl-16 order-1 md:order-2">
+                            <div class="space-y-1">
+                                <p class="text-slate-500 font-bold text-xl">2022.07 - 2022.11</p>
+                                <p class="text-slate-400 font-medium">孝感/实习</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SpeakLogic Section -->
+    <section id="project-speaklogic" class="py-32 bg-white opacity-0 animate-fade-in" style="animation-delay: 0.3s;">
+        <div class="max-w-7xl mx-auto px-8 lg:px-16">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 space-y-4">
+                <div class="max-w-3xl">
+                    <span class="section-tag">Project｜SpeakLogic AI 面试表达训练助手</span>
+                    <h2 class="text-4xl font-black text-slate-900 mb-6">SpeakLogic</h2>
+                    <p class="text-2xl text-indigo-600 font-bold mb-4">AI 面试表达教练，不教答案，只教表达结构</p>
+                    <p class="text-lg text-slate-500 leading-relaxed">把“脑子里的答案”翻译成“面试官听得进去的话”，聚焦于表达的可理解性与结构化思维。</p>
+                </div>
+                <div class="bg-indigo-50 px-8 py-6 rounded-3xl border border-indigo-100 shadow-sm">
+                    <p class="text-3xl font-black text-indigo-600">北极星指标</p>
+                    <p class="text-slate-500 font-bold mt-1">结构化表达采纳率</p>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Card 1: 结构化脚手架 -->
+                <div class="bg-slate-50 p-10 rounded-3xl border border-slate-100 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-blue-500 rounded-2xl flex items-center justify-center text-white mb-8 group-hover:scale-110 transition-transform">
+                        <i data-lucide="layout-template" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4 text-slate-900">结构化脚手架</h4>
+                    <p class="text-slate-500 mb-8 leading-relaxed">提供 CARL / PREP 模板引导。AI 润色表达、标注缺失项，明确优化方向。</p>
+                    <div class="pt-6 border-t border-slate-200">
+                        <span class="text-xs font-black text-indigo-500 uppercase tracking-widest">设计逻辑</span>
+                        <p class="text-sm font-bold text-slate-700 mt-1">降低开口门槛，建立初步框架</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: 表达结构热力图 -->
+                <div class="bg-slate-50 p-10 rounded-3xl border border-slate-100 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-orange-500 rounded-2xl flex items-center justify-center text-white mb-8 group-hover:scale-110 transition-transform">
+                        <i data-lucide="bar-chart-3" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4 text-slate-900">表达结构热力图</h4>
+                    <p class="text-slate-500 mb-8 leading-relaxed">颜色标注具体问题（语速、断层）。语义分析将抽象问题转化为可改建议。</p>
+                    <div class="pt-6 border-t border-slate-200">
+                        <span class="text-xs font-black text-indigo-500 uppercase tracking-widest">设计逻辑</span>
+                        <p class="text-sm font-bold text-slate-700 mt-1">低情绪伤害反馈，可视化进步</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: 追问式模拟面试官 -->
+                <div class="bg-slate-900 p-10 rounded-3xl text-white hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-purple-500 rounded-2xl flex items-center justify-center text-white mb-8 group-hover:scale-110 transition-transform">
+                        <i data-lucide="user-check" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">追问式模拟面试官</h4>
+                    <p class="text-slate-300 mb-8 leading-relaxed">识别简历模糊点，生成个性化深度追问。压实表达可信度，提升说服力。</p>
+                    <div class="pt-6 border-t border-white/10">
+                        <span class="text-xs font-black text-purple-400 uppercase tracking-widest">核心杠杆</span>
+                        <p class="text-sm font-bold text-slate-100 mt-1">抓住面试灵魂：真实对话压力</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doubao Analysis Section -->
+    <section id="analysis" class="py-32 bg-slate-50 opacity-0 animate-fade-in" style="animation-delay: 0.4s;">
+        <div class="max-w-7xl mx-auto px-8 lg:px-16">
+            <div class="text-center mb-20">
+                <span class="section-tag">Analysis｜产品拆解：豆包</span>
+                <h2 class="text-4xl font-black text-slate-900">产品拆解：豆包 (Doubao)</h2>
+                <p class="text-slate-600 mt-4 text-lg">从“表达体验”视角看字节跳动如何打造“最没有距离感”的 AI</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="flex items-center space-x-3 px-2">
+                        <span class="px-3 py-1 bg-green-500 text-white text-xs font-black rounded-md">做得好</span>
+                        <h3 class="text-2xl font-bold text-slate-900">优势分析</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="p-10 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all border-l-8 border-l-green-500">
+                            <p class="font-black text-xl text-slate-900 mb-3">1. 语音交互呼吸感</p>
+                            <p class="text-slate-500 leading-relaxed">自然停顿与语气词，符合播音“停连”逻辑，亲近感极强。牺牲效率换取情感共鸣。</p>
+                        </div>
+                        <div class="p-10 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all border-l-8 border-l-green-500">
+                            <p class="font-black text-xl text-slate-900 mb-3">2. 场景化入口降门槛</p>
+                            <p class="text-slate-500 leading-relaxed">首页卡片式引导，解决“不知道问什么”的问题，降低用户的认知负荷。</p>
+                        </div>
+                        <div class="p-10 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all border-l-8 border-l-green-500">
+                            <p class="font-black text-xl text-slate-900 mb-3">3. 失败处理体面感</p>
+                            <p class="text-slate-500 leading-relaxed">边界处采用引导式回复而非冷淡拒绝，情绪兜底让 AI 更有“温度”。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="flex items-center space-x-3 px-2">
+                        <span class="px-3 py-1 bg-orange-500 text-white text-xs font-black rounded-md">可改进</span>
+                        <h3 class="text-2xl font-bold text-slate-900">优化建议</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="p-10 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all border-l-8 border-l-red-500">
+                            <div class="flex justify-between items-center mb-3">
+                                <p class="font-black text-xl text-slate-900">1. 语音控制权</p>
+                                <span class="px-2 py-0.5 bg-red-100 text-red-600 text-xs font-black rounded">P0</span>
+                            </div>
+                            <p class="text-slate-500 leading-relaxed">无法打断/调速。建议：增加语速调节与文字同步高亮，将控制权归还用户。</p>
+                        </div>
+                        <div class="p-10 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all border-l-8 border-l-yellow-400">
+                            <div class="flex justify-between items-center mb-3">
+                                <p class="font-black text-xl text-slate-900">2. 长回答结构预览</p>
+                                <span class="px-2 py-0.5 bg-yellow-100 text-yellow-600 text-xs font-black rounded">P1</span>
+                            </div>
+                            <p class="text-slate-500 leading-relaxed">增加“要点速览”，符合教育学先行组织者理论，提升信息吸收效率。</p>
+                        </div>
+                        <div class="p-10 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all border-l-8 border-l-slate-400">
+                            <div class="flex justify-between items-center mb-3">
+                                <p class="font-black text-xl text-slate-900">3. 引入表达反馈模式</p>
+                                <span class="px-2 py-0.5 bg-slate-100 text-slate-600 text-xs font-black rounded">P2</span>
+                            </div>
+                            <p class="text-slate-500 leading-relaxed">新增表达优化模块，让 AI 不仅能答疑，也能作为教练优化用户的表达习惯。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Path Section -->
+    <section id="career-plan" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-8 lg:px-16">
+            <div class="text-center mb-20">
+                <span class="section-tag">Career Plan｜未来五年职业规划</span>
+                <h2 class="text-4xl font-black text-slate-900">未来五年职业规划</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 relative">
+                <!-- 1-2 Years -->
+                <div class="relative p-10 rounded-3xl bg-slate-50 border border-slate-100 text-center hover:shadow-xl transition-all group">
+                    <div class="w-16 h-16 bg-indigo-600 text-white rounded-2xl flex items-center justify-center font-black text-xl mx-auto mb-8 shadow-lg shadow-indigo-100 group-hover:scale-110 transition-transform">1-2</div>
+                    <h4 class="font-black text-2xl mb-6 text-slate-900">夯实执行层</h4>
+                    <p class="text-lg text-slate-500 leading-relaxed">成为靠谱的执行型 AI PM，熟练完成从需求原型到数据复盘的全链路跟进。</p>
+                </div>
+                <!-- 2-3 Years -->
+                <div class="relative p-10 rounded-3xl bg-slate-50 border border-slate-100 text-center hover:shadow-xl transition-all group md:mt-8">
+                    <div class="w-16 h-16 bg-purple-600 text-white rounded-2xl flex items-center justify-center font-black text-xl mx-auto mb-8 shadow-lg shadow-purple-100 group-hover:scale-110 transition-transform">2-3</div>
+                    <h4 class="font-black text-2xl mb-6 text-slate-900">深耕垂直域</h4>
+                    <p class="text-lg text-slate-500 leading-relaxed">独立负责 AI 教育或语音交互核心模块，在垂直领域形成专业的技术与体验壁垒。</p>
+                </div>
+                <!-- 3-5 Years -->
+                <div class="relative p-10 rounded-3xl bg-slate-50 border border-slate-100 text-center hover:shadow-xl transition-all group md:mt-16">
+                    <div class="w-16 h-16 bg-pink-600 text-white rounded-2xl flex items-center justify-center font-black text-xl mx-auto mb-8 shadow-lg shadow-pink-100 group-hover:scale-110 transition-transform">3-5</div>
+                    <h4 class="font-black text-2xl mb-6 text-slate-900">成为专家型</h4>
+                    <p class="text-lg text-slate-500 leading-relaxed">主导核心体验迭代，输出行业领先的对话规范，打造具有行业影响力的 AI 产品。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="py-32 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-8 lg:px-16">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div class="space-y-10">
+                    <h2 class="text-5xl font-black leading-tight">准备好一起<br><span class="text-indigo-400">定义 AI 交互</span> 的未来了吗？</h2>
+                    <p class="text-slate-400 text-xl leading-relaxed">期待加入优秀团队，一起定义更自然、更有效的 AI 交互未来。</p>
+                    <div class="flex flex-col space-y-6">
+                        <a href="mailto:huangzyi6468@163.com" class="flex items-center space-x-4 text-slate-300 hover:text-white transition-colors group">
+                            <div class="w-12 h-12 bg-white/5 rounded-xl flex items-center justify-center group-hover:bg-indigo-500/20 transition-all">
+                                <i data-lucide="mail" class="w-6 h-6 text-indigo-400"></i>
+                            </div>
+                            <span class="text-xl">huangzyi6468@163.com</span>
+                        </a>
+                        <div class="flex items-center space-x-4 text-slate-300 group">
+                            <div class="w-12 h-12 bg-white/5 rounded-xl flex items-center justify-center group-hover:bg-indigo-500/20 transition-all">
+                                <i data-lucide="phone" class="w-6 h-6 text-indigo-400"></i>
+                            </div>
+                            <span class="text-xl">+86 185-1541-9902</span>
+                        </div>
+                        <div class="flex items-center space-x-4 text-slate-300 group">
+                            <div class="w-12 h-12 bg-white/5 rounded-xl flex items-center justify-center group-hover:bg-indigo-500/20 transition-all">
+                                <i data-lucide="message-circle" class="w-6 h-6 text-indigo-400"></i>
+                            </div>
+                            <span class="text-xl">WeChat: Hzy0030301</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-8">
+                    <div class="bg-white/5 p-10 rounded-3xl border border-white/10 backdrop-blur-sm">
+                        <h4 class="text-xl font-bold mb-6 flex items-center">
+                            <i data-lucide="file-text" class="w-5 h-5 mr-3 text-indigo-400"></i> 作品集说明
+                        </h4>
+                        <p class="text-slate-400 mb-8 leading-relaxed">
+                            本作品集展示了我在 AI 产品设计中的思考与实践。如果您对我的经历感兴趣，欢迎通过以上方式随时联系。
+                        </p>
+                        <a href="#" class="w-full py-4 bg-white/5 rounded-2xl border border-white/10 flex items-center justify-center space-x-3 hover:bg-white/10 transition-all font-bold">
+                            <span>获取完整作品集 (PDF)</span>
+                            <i data-lucide="download" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
